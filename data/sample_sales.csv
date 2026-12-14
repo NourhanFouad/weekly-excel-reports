@@ -1,0 +1,214 @@
+date,product,quantity,unit price,customer
+2026-11-17,Cinnamon roll,3,22.00,Omar
+2026-11-17,Croissant,3,18.00,Ali
+2026-11-17,Cinnamon roll,1,22.00,
+2026-11-17,Sourdough loaf,2,35.00,Mona
+2026-11-17,Cinnamon roll,1,22.00,Omar
+2026-11-17,Flat white,3,45.00,
+2026-11-17,Flat white,2,45.00,Omar
+2026-11-18,Whole wheat loaf,3,28.00,Ali
+2026-11-18,Sourdough loaf,3,35.00,Sara
+2026-11-18,Whole wheat loaf,3,28.00,Sara
+2026-11-18,Croissant,1,18.00,Mona
+2026-11-18,Flat white,3,45.00,Ali
+2026-11-18,Flat white,2,45.00,
+2026-11-18,Flat white,1,45.00,Mona
+2026-11-19,Sourdough loaf,1,35.00,Ali
+2026-11-19,Whole wheat loaf,2,28.00,Ali
+2026-11-19,Croissant,2,18.00,
+2026-11-19,Flat white,3,45.00,Mona
+2026-11-19,Cinnamon roll,3,22.00,Ali
+2026-11-20,Croissant,3,18.00,Sara
+2026-11-20,Croissant,3,18.00,Omar
+2026-11-20,Croissant,3,18.00,
+2026-11-20,Cinnamon roll,1,22.00,Omar
+2026-11-20,Cinnamon roll,2,22.00,Mona
+2026-11-20,Sourdough loaf,1,35.00,Ali
+2026-11-20,Flat white,1,45.00,Mona
+2026-11-21,Flat white,1,45.00,Sara
+2026-11-21,Croissant,2,18.00,Ali
+2026-11-21,Sourdough loaf,1,35.00,
+2026-11-21,Cinnamon roll,1,22.00,Ali
+2026-11-21,Cinnamon roll,2,22.00,
+2026-11-22,Cinnamon roll,1,22.00,Sara
+2026-11-22,Croissant,1,18.00,Sara
+2026-11-22,Sourdough loaf,3,35.00,
+2026-11-22,Sourdough loaf,1,35.00,Ali
+2026-11-22,Croissant,3,18.00,Mona
+2026-11-22,Whole wheat loaf,3,28.00,Sara
+2026-11-22,Croissant,2,18.00,Mona
+2026-11-22,Whole wheat loaf,2,28.00,Ali
+2026-11-23,Cinnamon roll,2,22.00,
+2026-11-23,Cinnamon roll,1,22.00,
+2026-11-23,Cinnamon roll,2,22.00,Ali
+2026-11-23,Whole wheat loaf,2,28.00,Ali
+2026-11-23,Croissant,3,18.00,Mona
+2026-11-23,Cinnamon roll,2,22.00,Sara
+2026-11-23,Flat white,3,45.00,Mona
+2026-11-23,Sourdough loaf,2,35.00,
+2026-11-23,Cinnamon roll,3,22.00,Omar
+2026-11-23,Sourdough loaf,3,35.00,Mona
+2026-11-23,Flat white,2,45.00,Mona
+2026-11-24,Flat white,1,45.00,
+2026-11-24,Sourdough loaf,3,35.00,Sara
+2026-11-24,Croissant,2,18.00,Ali
+2026-11-24,Croissant,3,18.00,
+2026-11-24,Croissant,1,18.00,Mona
+2026-11-24,Whole wheat loaf,2,28.00,Mona
+2026-11-24,Cinnamon roll,2,22.00,Mona
+2026-11-24,Flat white,1,45.00,Sara
+2026-11-25,Croissant,3,18.00,Omar
+2026-11-25,Croissant,1,18.00,Mona
+2026-11-25,Whole wheat loaf,3,28.00,Ali
+2026-11-25,Sourdough loaf,1,35.00,
+2026-11-25,Croissant,2,18.00,Omar
+2026-11-25,Flat white,1,45.00,Sara
+2026-11-26,Whole wheat loaf,3,28.00,Ali
+2026-11-26,Croissant,1,18.00,Sara
+2026-11-26,Sourdough loaf,3,35.00,Omar
+2026-11-26,Croissant,3,18.00,Omar
+2026-11-26,Croissant,2,18.00,Sara
+2026-11-26,Cinnamon roll,2,22.00,
+2026-11-26,Whole wheat loaf,2,28.00,Mona
+2026-11-26,Cinnamon roll,2,22.00,Ali
+2026-11-26,Croissant,3,18.00,Ali
+2026-11-27,Flat white,3,45.00,Ali
+2026-11-27,Sourdough loaf,2,35.00,Omar
+2026-11-27,Whole wheat loaf,1,28.00,Ali
+2026-11-27,Cinnamon roll,3,22.00,Ali
+2026-11-27,Cinnamon roll,3,22.00,Omar
+2026-11-27,Sourdough loaf,3,35.00,Ali
+2026-11-27,Cinnamon roll,2,22.00,
+2026-11-27,Croissant,1,18.00,Sara
+2026-11-28,Sourdough loaf,1,35.00,Sara
+2026-11-28,Sourdough loaf,3,35.00,
+2026-11-28,Whole wheat loaf,2,28.00,
+2026-11-28,Sourdough loaf,1,35.00,Ali
+2026-11-28,Sourdough loaf,1,35.00,
+2026-11-28,Croissant,1,18.00,Sara
+2026-11-28,Cinnamon roll,3,22.00,Ali
+2026-11-28,Sourdough loaf,3,35.00,Sara
+2026-11-29,Whole wheat loaf,2,28.00,
+2026-11-29,Flat white,1,45.00,Mona
+2026-11-29,Whole wheat loaf,1,28.00,Sara
+2026-11-29,Cinnamon roll,1,22.00,Omar
+2026-11-29,Whole wheat loaf,2,28.00,Omar
+2026-11-29,Sourdough loaf,2,35.00,
+2026-11-29,Flat white,1,45.00,Mona
+2026-11-29,Whole wheat loaf,2,28.00,
+2026-11-29,Cinnamon roll,3,22.00,Ali
+2026-11-30,Flat white,2,45.00,Sara
+2026-11-30,Sourdough loaf,1,35.00,Sara
+2026-11-30,Sourdough loaf,1,35.00,Sara
+2026-11-30,Flat white,1,45.00,Sara
+2026-12-01,Cinnamon roll,2,22.00,Mona
+2026-12-01,Whole wheat loaf,2,28.00,Sara
+2026-12-01,Croissant,2,18.00,Ali
+2026-12-01,Cinnamon roll,2,22.00,Mona
+2026-12-01,Croissant,1,18.00,Mona
+2026-12-01,Flat white,1,45.00,Omar
+2026-12-01,Cinnamon roll,1,22.00,Ali
+2026-12-01,Sourdough loaf,3,35.00,Omar
+2026-12-01,Sourdough loaf,2,35.00,Ali
+2026-12-01,Cinnamon roll,3,22.00,
+2026-12-01,Flat white,3,45.00,Sara
+2026-12-01,Cinnamon roll,2,22.00,Sara
+2026-12-02,Flat white,3,45.00,Mona
+2026-12-02,Flat white,3,45.00,Ali
+2026-12-02,Flat white,1,45.00,Omar
+2026-12-02,Whole wheat loaf,3,28.00,Mona
+2026-12-02,Cinnamon roll,1,22.00,Ali
+2026-12-02,Whole wheat loaf,2,28.00,Omar
+2026-12-02,Sourdough loaf,2,35.00,Mona
+2026-12-02,Cinnamon roll,2,22.00,Sara
+2026-12-02,Flat white,3,45.00,Sara
+2026-12-03,Flat white,3,45.00,Sara
+2026-12-03,Croissant,3,18.00,
+2026-12-03,Sourdough loaf,3,35.00,Sara
+2026-12-03,Flat white,1,45.00,Omar
+2026-12-03,Flat white,1,45.00,
+2026-12-03,Sourdough loaf,3,35.00,Sara
+2026-12-03,Flat white,1,45.00,Sara
+2026-12-03,Croissant,1,18.00,Sara
+2026-12-03,Sourdough loaf,3,35.00,Ali
+2026-12-03,Croissant,3,18.00,Mona
+2026-12-03,Sourdough loaf,1,35.00,
+2026-12-03,Cinnamon roll,3,22.00,Omar
+2026-12-04,Cinnamon roll,3,22.00,Sara
+2026-12-04,Cinnamon roll,1,22.00,
+2026-12-04,Croissant,3,18.00,Omar
+2026-12-04,Sourdough loaf,1,35.00,Omar
+2026-12-04,Whole wheat loaf,2,28.00,
+2026-12-05,Croissant,2,18.00,
+2026-12-05,Flat white,2,45.00,
+2026-12-05,Flat white,1,45.00,Ali
+2026-12-05,Cinnamon roll,1,22.00,Ali
+2026-12-05,Whole wheat loaf,2,28.00,
+2026-12-05,Cinnamon roll,3,22.00,
+2026-12-05,Flat white,1,45.00,Ali
+2026-12-05,Whole wheat loaf,1,28.00,Sara
+2026-12-05,Flat white,3,45.00,Ali
+2026-12-05,Cinnamon roll,2,22.00,
+2026-12-06,Whole wheat loaf,2,28.00,Omar
+2026-12-06,Whole wheat loaf,3,28.00,
+2026-12-06,Croissant,1,18.00,
+2026-12-06,Croissant,3,18.00,Ali
+2026-12-06,Cinnamon roll,3,22.00,
+2026-12-06,Croissant,1,18.00,Mona
+2026-12-07,Croissant,2,18.00,Ali
+2026-12-07,Whole wheat loaf,1,28.00,
+2026-12-07,Croissant,1,18.00,Mona
+2026-12-07,Flat white,1,45.00,Ali
+2026-12-08,Cinnamon roll,1,22.00,Ali
+2026-12-08,Cinnamon roll,3,22.00,
+2026-12-08,Sourdough loaf,2,35.00,Sara
+2026-12-08,Flat white,3,45.00,Sara
+2026-12-08,Flat white,1,45.00,Omar
+2026-12-08,Sourdough loaf,1,35.00,Mona
+2026-12-08,Whole wheat loaf,1,28.00,Mona
+2026-12-08,Whole wheat loaf,1,28.00,
+2026-12-08,Sourdough loaf,2,35.00,Omar
+2026-12-08,Sourdough loaf,2,35.00,Omar
+2026-12-08,Flat white,1,45.00,Sara
+2026-12-09,Sourdough loaf,2,35.00,Mona
+2026-12-09,Sourdough loaf,2,35.00,Ali
+2026-12-09,Cinnamon roll,3,22.00,Mona
+2026-12-09,Sourdough loaf,1,35.00,Mona
+2026-12-09,Croissant,2,18.00,Ali
+2026-12-10,Sourdough loaf,1,35.00,
+2026-12-10,Flat white,2,45.00,Omar
+2026-12-10,Cinnamon roll,2,22.00,Sara
+2026-12-10,Croissant,1,18.00,Ali
+2026-12-10,Sourdough loaf,2,35.00,
+2026-12-10,Croissant,1,18.00,
+2026-12-10,Croissant,3,18.00,Mona
+2026-12-10,Flat white,2,45.00,Mona
+2026-12-10,Sourdough loaf,2,35.00,
+2026-12-10,Cinnamon roll,3,22.00,Sara
+2026-12-10,Flat white,3,45.00,Mona
+2026-12-11,Croissant,3,18.00,
+2026-12-11,Whole wheat loaf,3,28.00,Omar
+2026-12-11,Whole wheat loaf,2,28.00,Ali
+2026-12-11,Sourdough loaf,1,35.00,
+2026-12-12,Croissant,3,18.00,
+2026-12-12,Flat white,3,45.00,Mona
+2026-12-12,Whole wheat loaf,2,28.00,Ali
+2026-12-12,Croissant,1,18.00,Sara
+2026-12-12,Sourdough loaf,3,35.00,Omar
+2026-12-12,Cinnamon roll,3,22.00,
+2026-12-13,Croissant,1,18.00,Mona
+2026-12-13,Croissant,2,18.00,Sara
+2026-12-13,Whole wheat loaf,1,28.00,Ali
+2026-12-13,Cinnamon roll,2,22.00,Omar
+2026-12-13,Cinnamon roll,2,22.00,Mona
+2026-12-13,Flat white,2,45.00,
+2026-12-13,Sourdough loaf,2,35.00,Ali
+2026-12-13,Sourdough loaf,1,35.00,Mona
+2026-12-13,Cinnamon roll,1,22.00,Sara
+2026-12-13,Cinnamon roll,3,22.00,Sara
+2026-12-14,Whole wheat loaf,3,28.00,Ali
+2026-12-14,Flat white,3,45.00,Omar
+2026-12-14,Cinnamon roll,3,22.00,Omar
+2026-12-14,Flat white,1,45.00,
+2026-12-14,Cinnamon roll,1,22.00,
+2026-12-14,Whole wheat loaf,1,28.00,Mona

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly reports</title>
+<style>
+  :root { --ink:#16202a; --muted:#5b6b7c; --line:#e6ebf0; --brand:#1f4e79; }
+  body { margin:0; font-family:system-ui,sans-serif; background:#f6f8fa; color:var(--ink); }
+  header { background:var(--brand); color:#fff; padding:16px 24px; }
+  main { max-width:900px; margin:0 auto; padding:22px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px; margin-bottom:18px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:8px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+  input, button { font:inherit; }
+  input[type=file], input[type=date] { padding:8px; border:1px solid var(--line); border-radius:6px; }
+  button { background:var(--brand); color:#fff; border:0; padding:9px 14px; border-radius:6px; cursor:pointer; }
+  .flash { padding:10px; border-radius:6px; background:#e9f6ee; margin-bottom:12px; }
+  .flash.error, .flash.warning { background:#fdf3e6; }
+  .muted { color:var(--muted); font-size:13px; }
+  code { background:#f1f4f7; padding:2px 6px; border-radius:4px; }
+</style></head>
+<body>
+<header><strong>Weekly reports</strong></header>
+<main>
+{% for category, message in get_flashed_messages(with_categories=true) %}<p class="flash {{ category }}">{{ message }}</p>{% endfor %}
+<div class="card">
+  <h1>Sales data</h1>
+  <p class="muted">{{ rows }} rows loaded{% if first %} &middot; {{ first }} to {{ last }}{% endif %}.
+    {% if email %} Reports are addressed to {{ email }}.{% else %} No report email set (REPORT_EMAIL).{% endif %}</p>
+  <form method="post" action="/upload" enctype="multipart/form-data">
+    <input type="file" name="file" accept=".csv,.xlsx" required>
+    <button type="submit">Load spreadsheet</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Make a report</h2>
+  <form method="post" action="/reports">
+    <label>Any date in the week <input type="date" name="week" required></label>
+    <button type="submit">Build the weekly report</button>
+  </form>
+  <p class="muted">Or from cron: <code>flask --app app weekly-report</code> builds last week and records the email.</p>
+</div>
+
+<div class="card">
+  <h2>Past reports</h2>
+  <table>
+    <thead><tr><th>Week</th><th>Revenue</th><th>Sales</th><th>vs previous</th><th></th></tr></thead>
+    <tbody>
+    {% for report in reports %}
+      <tr>
+        <td>{{ report['week_start'] }} to {{ report['week_end'] }}</td>
+        <td>EGP {{ "%.2f"|format(report['revenue_cents'] / 100) }}</td>
+        <td>{{ report['orders'] }}</td>
+        <td>{{ "%+.2f"|format(report['change_bp'] / 100) }}%</td>
+        <td><a href="/reports/{{ report['id'] }}">Open</a></td>
+      </tr>
+    {% else %}
+      <tr><td colspan="5" class="muted">No reports yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+</main>
+</body></html>
